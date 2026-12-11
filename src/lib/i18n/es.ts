@@ -106,7 +106,6 @@ const es: Record<TranslationKey, string> = {
 	'page.hintReset': 'reiniciar',
 	'page.hintMusic': 'música',
 	'page.hintFullscreen': 'pantalla completa',
-	'page.embedCta': 'Incrusta este lindo temporizador en Notion ♡',
 	'page.aboutEyebrow': 'Sobre el Cute Timer',
 	'page.sec1Title': '¿Qué es el Cute Timer?',
 	'page.sec1Body':

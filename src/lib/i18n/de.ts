@@ -116,7 +116,6 @@ const de: Record<TranslationKey, string> = {
 	'page.hintReset': 'reset',
 	'page.hintMusic': 'musik',
 	'page.hintFullscreen': 'vollbild',
-	'page.embedCta': 'Diesen süßen Timer in Notion einbetten ♡',
 	'page.aboutEyebrow': 'Über den Cute Timer',
 	'page.sec1Title': 'Was ist der Cute Timer?',
 	'page.sec1Body':
